@@ -1,6 +1,6 @@
 # はじめに
 
-RETUSSの開発環境構築の手順について説明します。
+RETUSSの開発環境構築の詳細手順について説明します。
 
 概要は、READMEを参照してください。
 
@@ -99,7 +99,7 @@ Gradleのビルド（正確には依存Jarファイルのダウンロード）�
 
 Gradleでbuildできるように設定します。
 
-PowerShellのコマンドであれば、次のコマンドを実行すると、 `build\libs\` ディレクトリ下にretuss-1.0.0.jarファイルができると思います。
+PowerShellのコマンドであれば、次のコマンドを実行すると、 `build\libs\` ディレクトリ下にretuss-1.0.0-snapshot.jarファイルができると思います。
 
 ```sh
 gradle build
@@ -108,5 +108,5 @@ gradle build
 次のコマンドで実行してみましょう。
 
 ```sh
-java -jar retuss-1.0.0.jar
+java -jar build\libs\retuss-1.0.0-snapshot.jar
 ```
